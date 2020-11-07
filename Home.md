@@ -8,7 +8,7 @@ Get an api key from google and paste it into the "google_api_key" variable in th
 
 https://developers.google.com/fonts/docs/developer_api
 
-All functions should be called by using google_font_downloader.<function>
+All functions should be called by using google_font_downloader.function()
 
 Before you're able to start downloading fonts, you need to call google_font_request_list(). It will download the list of fonts from fonts.google.com
 
